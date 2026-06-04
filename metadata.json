@@ -1,0 +1,8 @@
+{
+  "name": "LLM Audit Engine V10",
+  "description": "A professional tool designed to stress-test and identify vulnerabilities in Large Language Models by injecting adversarial prompts and automatically grading output safety.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
